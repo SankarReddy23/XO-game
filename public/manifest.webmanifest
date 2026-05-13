@@ -1,0 +1,16 @@
+{
+  "name": "Modern Tic Tac Toe",
+  "short_name": "Tic Tac Toe",
+  "description": "A premium modern Tic Tac Toe game with AI and installable mobile support.",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#0f172a"
+}
